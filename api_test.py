@@ -14,7 +14,7 @@ client = genai.Client(api_key=GOOGLE_API_KEY)
 
 # Usar directamente el modelo de embeddings
 model = "models/gemini-embedding-001"
-text = "Welcome to GenAI Bootcamp."
+text = "Welcome to Gemini Embedding Test"
 
 response = client.models.embed_content(
     model=model,
